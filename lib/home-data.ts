@@ -61,27 +61,27 @@ export const researchInterests = {
         {
             language: "python",
             code: `class LearningDynamics:
-    def predict_scaling(self, network, data):
-        # Find simple descriptions of learned computations
-        computations = extract_computational_units(network)
-        return model_emergence_over_training(computations, data)`
+    def predict_scaling(self, net, data):
+        # Simple units of learned computation
+        units = extract_units(net)
+        return predict_emergence(units, data)`
         },
         {
             language: "python",
             code: `class FeatureLearning:
-    def compose_and_adapt(self, model, new_patterns):
-        # Reuse hierarchical structure while learning new features
-        features = learn_compositional_rules(model)
-        return update_without_forgetting(features, new_patterns)`
+    def compose_and_adapt(self, model, x):
+        # Reuse structure & learn new features
+        rules = learn_composition(model)
+        return adapt_features(rules, x)`
         },
         {
             language: "python",
             code: `class LatentReasoning:
-    def reason_continuously(self, hidden_state, steps):
-        # Track how internal representations evolve
+    def reason(self, state, steps):
+        # Track how representations evolve
         for _ in range(steps):
-            hidden_state = refine_latent_trajectory(hidden_state)
-        return decode_answer(hidden_state)`
+            state = refine_state(state)
+        return decode(state)`
         },
     ],
     explanation: `'''
@@ -89,14 +89,11 @@ export const researchInterests = {
 
 My goal is to build a predictive theory of deep learning that explains why and when frontier capabilities emerge—combining empirical observation with mathematical analysis to derive testable predictions.
 
-1. Describing Learned Computations:
-   Different architectures often learn similar computations, yet their weights look completely different. Inspired by statistical physics, I look for simple, architecture-independent ways to describe what models learn and predict when new capabilities emerge during training.
+Different architectures often learn similar computations, yet their weights look completely different. Inspired by statistical physics, I look for simple, architecture-independent ways to describe what models learn and predict when new capabilities emerge during training.
 
-2. Composition & Feature Learning:
-   I study what makes neural networks so expressive and data-efficient: how they compose simpler rules to handle complex data, and how having extra capacity lets them learn new features without losing the ability to correct rare mistakes.
+I also study what makes neural networks so expressive and data-efficient: how they compose simpler rules to handle complex data, and how having extra capacity lets them learn new features without losing the ability to correct rare mistakes.
 
-3. Latent Reasoning Dynamics:
-   I am interested in reasoning as a physical process—understanding how internal representations move and evolve through latent space, and how we can guide those trajectories when intermediate steps are hard to supervise.
+Finally, I am interested in reasoning as a physical process—understanding how internal representations move and evolve through latent space, and how we can guide those trajectories when intermediate steps are hard to supervise.
 '''`,
     stack: {
         command: "ls -a research_fields",

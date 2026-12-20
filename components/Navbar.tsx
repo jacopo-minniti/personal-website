@@ -135,7 +135,7 @@ export default function Navbar() {
           <div className="h-4 w-px bg-border hidden md:block"></div>
 
           <div className="hidden md:flex items-center gap-2 text-[17px] tracking-wide text-[var(--pastel-orange)]">
-            <a href="/CV.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">CV</a>
+            <a href="/CV.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">CV.pdf</a>
           </div>
         </div>
       </div>
@@ -186,7 +186,7 @@ export default function Navbar() {
               );
             })}
             <div className="flex items-center gap-2 text-lg text-[var(--pastel-orange)]">
-              <a href="/CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+              <a href="/CV.pdf" target="_blank" rel="noopener noreferrer">CV.pdf</a>
             </div>
           </div>
 

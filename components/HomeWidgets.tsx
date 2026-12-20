@@ -41,16 +41,24 @@ export function GalleryViewer() {
     const currentImage = galleryImages[index];
 
     return (
-        <TerminalCard title="gallery_viewer.exe" className="h-full relative group">
+        <TerminalCard title="gallery_viewer.app" className="h-full relative group">
             <div className="relative w-full h-[400px] overflow-hidden bg-black">
-                {/* Image */}
-                <div className="absolute inset-0">
-                    <Image
-                        src={currentImage.path}
-                        alt="Gallery Image"
-                        fill
-                        className="object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-                    />
+                {/* Sliding Image Track */}
+                <div
+                    className="flex h-full transition-transform duration-500 ease-out"
+                    style={{ transform: `translateX(-${index * 100}%)` }}
+                >
+                    {galleryImages.map((img, i) => (
+                        <div key={img.path} className="relative w-full h-full shrink-0">
+                            <Image
+                                src={img.path}
+                                alt={img.description || `Gallery Image ${i + 1}`}
+                                fill
+                                priority
+                                className="object-cover opacity-85 group-hover:opacity-100 transition-opacity duration-300"
+                            />
+                        </div>
+                    ))}
                 </div>
 
                 {/* Description Overlay */}
