@@ -17,8 +17,8 @@ export const galleryImages = [
 
 export const bioData = {
     name: "Jacopo Minniti",
-    subtitle: "Undergraduate Student // Junior AI Researcher",
-    bioText: "Hello! I’m interested in discovering and formally describing the principles shared by learning systems, from biological to artificial intelligence. My dream is a theory of deep learning that explains these systems at scale and predicts major discoveries we have yet to make.\n\nI’m especially drawn to tractable idealizations: simple models that strip away complex dynamics while preserving the mechanisms that matter. When they make accurate predictions, that is evidence they have captured something essential.\n\nI’m currently pursuing a bachelor’s degree at Minerva University. I work as a research assistant at the University of Toronto under [Tim G. J. Rudner](https://timrudner.com/), where I study uncertainty quantification and diffusion models for language. I’m a Member of Technical Staff at Sakana AI under [Richard Sproat](https://rws.xoba.com/) working on learning theory.\n\nI want to spend my life at the edge of what I understand, always moving it a little further.",
+    subtitle: "",
+    bioText: "Hello! I’m interested in discovering and formally describing the principles shared by learning systems, from biological to artificial intelligence. My dream is a theory of deep learning that explains these systems at scale and predicts major discoveries we have yet to make.\n\nI’m especially drawn to tractable idealizations: simple models that strip away complex dynamics while preserving the mechanisms that matter. When they make accurate predictions, that is evidence they have captured something essential.\n\nI’m currently pursuing a bachelor’s degree at Minerva University. I work as a research assistant at the University of Toronto under [Tim G. J. Rudner](https://timrudner.com/), where I study uncertainty quantification and diffusion models for language. Previously, I was a Member of Technical Staff at Sakana AI under [Richard Sproat](https://rws.xoba.com/), where I worked on learning theory.\n\nI want to spend my life at the edge of what I understand, always moving it a little further.",
     affiliations: [
         { name: "Sakana AI", url: "https://sakana.ai/", colorClass: "bg-[var(--pastel-purple)]/10 hover:bg-[var(--pastel-purple)]/20 border-[var(--pastel-purple)]/20 text-[var(--pastel-purple)]" },
         { name: "University of Toronto", url: "https://timrudner.com/", colorClass: "bg-[var(--pastel-blue)]/10 hover:bg-[var(--pastel-blue)]/20 border-[var(--pastel-blue)]/20 text-[var(--pastel-blue)]" },
@@ -60,41 +60,43 @@ export const researchInterests = {
     codeSnippets: [
         {
             language: "python",
-            code: `class NeuroAI(nn.Module):
-    def __init__(self):
-        super().__init__()
-        self.synapses = DynamicSynapses()
-        self.plasticity = HebbianLearning()
-
-    def forward(self, x):
-        # Biologically plausible forward pass
-        return self.plasticity(self.synapses(x))`
+            code: `class LearningDynamics:
+    def predict_scaling(self, network, data):
+        # Find simple descriptions of learned computations
+        computations = extract_computational_units(network)
+        return model_emergence_over_training(computations, data)`
         },
         {
             language: "python",
-            code: `class StatisticalPhysics:
-    def find_order_parameters(self, network):
-        # Compressing high-dimensional learning dynamics
-        state = measure_network_state(network)
-        order_parameters = identify_macroscopic_variables(state)
-
-        # Toward a statistical theory of intelligence
-        return characterize_phases(order_parameters)`
+            code: `class FeatureLearning:
+    def compose_and_adapt(self, model, new_patterns):
+        # Reuse hierarchical structure while learning new features
+        features = learn_compositional_rules(model)
+        return update_without_forgetting(features, new_patterns)`
         },
         {
             language: "python",
-            code: `class MechanisticInterpretability:
-    def analyze_representations(self, model):
-        """Decoding internal states"""
-        activations = run_with_hooks(model)
-        circuits = identify_circuits(activations)
-        return interpret_features(circuits)`
+            code: `class LatentReasoning:
+    def reason_continuously(self, hidden_state, steps):
+        # Track how internal representations evolve
+        for _ in range(steps):
+            hidden_state = refine_latent_trajectory(hidden_state)
+        return decode_answer(hidden_state)`
         },
     ],
     explanation: `'''
 <<< RESEARCH PROGRAM >>>
 
-Much of deep learning’s history has been driven by intuition rather than a precise account of why its systems work. Theory has often followed capabilities research as post hoc analysis; the aim instead is to develop a mathematical theory of intelligence that can guide more powerful frontier models.\n\nStatistical physics offers one promising direction. Deep-learning models are enormous and highly nonlinear, yet meaningful order parameters may reveal macroscopic phases, transitions, and learning dynamics that classical theory has difficulty capturing.\n\nA second direction comes from neuro-inspired models—not because human cognition is the only route to intelligence, but because human learning is remarkably efficient. Identifying the mechanisms behind that efficiency, and which aspects of neural organization matter, could lead to more capable and efficient artificial systems.\n\nMechanistic interpretability provides a complementary bridge: connecting internal representations and circuits to these principles may turn empirical observations into a more coherent theory.
+My goal is to build a predictive theory of deep learning that explains why and when frontier capabilities emerge—combining empirical observation with mathematical analysis to derive testable predictions.
+
+1. Describing Learned Computations:
+   Different architectures often learn similar computations, yet their weights look completely different. Inspired by statistical physics, I look for simple, architecture-independent ways to describe what models learn and predict when new capabilities emerge during training.
+
+2. Composition & Feature Learning:
+   I study what makes neural networks so expressive and data-efficient: how they compose simpler rules to handle complex data, and how having extra capacity lets them learn new features without losing the ability to correct rare mistakes.
+
+3. Latent Reasoning Dynamics:
+   I am interested in reasoning as a physical process—understanding how internal representations move and evolve through latent space, and how we can guide those trajectories when intermediate steps are hard to supervise.
 '''`,
     stack: {
         command: "ls -a research_fields",
