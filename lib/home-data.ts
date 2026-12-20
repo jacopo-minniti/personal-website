@@ -85,8 +85,6 @@ export const researchInterests = {
         },
     ],
     explanation: `'''
-<<< RESEARCH PROGRAM >>>
-
 My goal is to build a predictive theory of deep learning that explains why and when frontier capabilities emerge—combining empirical observation with mathematical analysis to derive testable predictions.
 
 Different architectures often learn similar computations, yet their weights look completely different. Inspired by statistical physics, I look for simple, architecture-independent ways to describe what models learn and predict when new capabilities emerge during training.
