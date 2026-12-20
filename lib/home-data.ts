@@ -35,6 +35,11 @@ export const bioData = {
 
 export const newsItems = [
     {
+        date: "2026-12-20",
+        title: "Relay paper accepted at ICLR 2027 (Spotlight)",
+        content: "Our Relay paper has been accepted at ICLR 2027 with a spotlight recommendation! See you in San Francisco!"
+    },
+    {
         date: "2026-08-17",
         title: "Accepted at School of Analytical Connectionism 2026",
         content: "I’m participating in the 2026 School on Analytical Connectionism in Gothenburg, bringing together statistical physics, ML, neuroscience, and cognitive science to study neural networks more theoretically. If you’re around (or simply interested in this kind of approach) reach out!"
@@ -48,13 +53,7 @@ export const newsItems = [
         date: "2026-01-23",
         title: "Joining Sakana AI as Summer Research Intern",
         content: "I am very happy to announce I will be working with the bright researchers at Sakana for a 4 months-long internship on the topic 'interpreting the geometries of representations caused by gradient descent and how to steer them to improve the generalization of models'."
-    },
-    {
-        date: "2025-08-15",
-        title: "Talk at University of Chicago: 'The (not so) bitter lesson'",
-        content: "I had the opportunity to give a talk on the future of AI scaling, inductive biases, and a bit of history of the opposing paradigms in the field, all while trying to give a perspective on what the bitter lesson really says. Find the lecture here: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e86d18bd-5645-4e7e-94af-b33a011692b6"
-    },
-
+    }
 ];
 
 export const researchInterests = {
