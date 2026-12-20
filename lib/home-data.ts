@@ -21,7 +21,7 @@ export const bioData = {
     bioText: "Hello! I’m interested in discovering and formally describing the principles shared by learning systems, from biological to artificial intelligence. My dream is a theory of deep learning that explains these systems at scale and predicts major discoveries we have yet to make.\n\nI’m especially drawn to tractable idealizations: simple models that strip away complex dynamics while preserving the mechanisms that matter. When they make accurate predictions, that is evidence they have captured something essential.\n\nI’m currently pursuing a bachelor’s degree at Minerva University. I work as a research assistant at the University of Toronto under [Tim G. J. Rudner](https://timrudner.com/), where I study uncertainty quantification and diffusion models for language. I’m a Member of Technical Staff at Sakana AI under [Richard Sproat](https://rws.xoba.com/) working on learning theory.\n\nI want to spend my life at the edge of what I understand, always moving it a little further.",
     affiliations: [
         { name: "Sakana AI", url: "https://sakana.ai/", colorClass: "bg-[var(--pastel-purple)]/10 hover:bg-[var(--pastel-purple)]/20 border-[var(--pastel-purple)]/20 text-[var(--pastel-purple)]" },
-        { name: "University of Toronto", url: "https://www.utoronto.ca/", colorClass: "bg-[var(--pastel-blue)]/10 hover:bg-[var(--pastel-blue)]/20 border-[var(--pastel-blue)]/20 text-[var(--pastel-blue)]" },
+        { name: "University of Toronto", url: "https://timrudner.com/", colorClass: "bg-[var(--pastel-blue)]/10 hover:bg-[var(--pastel-blue)]/20 border-[var(--pastel-blue)]/20 text-[var(--pastel-blue)]" },
         { name: "XLab (University of Chicago)", url: "https://xrisk.uchicago.edu/", colorClass: "bg-[var(--pastel-red)]/10 hover:bg-[var(--pastel-red)]/20 border-[var(--pastel-red)]/20 text-[var(--pastel-red)]" },
         // { name: "BLP Lab (NTU)", url: "https://sites.google.com/view/ntublplab/home?authuser=0", colorClass: "bg-[var(--pastel-green)]/10 hover:bg-[var(--pastel-green)]/20 border-[var(--pastel-green)]/20 text-[var(--pastel-green)]" },
         // { name: "Minerva University", url: "https://www.minerva.edu", colorClass: "bg-[var(--pastel-orange)]/10 hover:bg-[var(--pastel-orange)]/20 border-[var(--pastel-orange)]/20 text-[var(--pastel-orange)]" }
@@ -36,8 +36,8 @@ export const bioData = {
 export const newsItems = [
     {
         date: "2026-12-20",
-        title: "Relay paper accepted at ICLR 2027 (Spotlight)",
-        content: "Our Relay paper has been accepted at ICLR 2027 with a spotlight recommendation! See you in San Francisco!"
+        title: "Relay paper accepted at ICLR 2027 (Spotlight Recommendation)",
+        content: "Our 'Learned Relay Representations for Forward-Thinking Discrete Diffusion Models' paper has been accepted at ICLR 2027 with a spotlight recommendation! See you in San Francisco!"
     },
     {
         date: "2026-08-17",
@@ -97,7 +97,7 @@ export const researchInterests = {
 Much of deep learning’s history has been driven by intuition rather than a precise account of why its systems work. Theory has often followed capabilities research as post hoc analysis; the aim instead is to develop a mathematical theory of intelligence that can guide more powerful frontier models.\n\nStatistical physics offers one promising direction. Deep-learning models are enormous and highly nonlinear, yet meaningful order parameters may reveal macroscopic phases, transitions, and learning dynamics that classical theory has difficulty capturing.\n\nA second direction comes from neuro-inspired models—not because human cognition is the only route to intelligence, but because human learning is remarkably efficient. Identifying the mechanisms behind that efficiency, and which aspects of neural organization matter, could lead to more capable and efficient artificial systems.\n\nMechanistic interpretability provides a complementary bridge: connecting internal representations and circuits to these principles may turn empirical observations into a more coherent theory.
 '''`,
     stack: {
-        command: "ls -a active_stack",
-        technologies: ["PyTorch", "JAX", "vLLM", "transformer-lens", "gymnasium"]
+        command: "ls -a research_fields",
+        technologies: ["Statistical Physics", "Neuro-AI", "Mechanistic Interpretability", "Learning Theory"]
     }
 };

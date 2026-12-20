@@ -1,6 +1,5 @@
 "use client";
 
-import { useState, useEffect } from 'react';
 import { bioData } from '@/lib/home-data';
 
 type Segment = { type: 'text'; content: string } | { type: 'link'; text: string; url: string };
@@ -52,57 +51,10 @@ function parseMessage(msg: string): Segment[] {
 }
 
 export default function BioCard() {
-    const [charIndex, setCharIndex] = useState(0);
-    const [showCursor, setShowCursor] = useState(true);
-
-    // Memoize parsed segments so it doesn't run every render
-    // logic is outside component or useMemo
     const allSegments = parseMessage(bioData.bioText);
+    const showCursor = false;
 
-    // Calculate total length for termination
-    const totalLength = allSegments.reduce((acc, seg) =>
-        acc + (seg.type === 'text' ? seg.content.length : seg.text.length), 0);
-
-    useEffect(() => {
-        if (charIndex >= totalLength) {
-            setShowCursor(false);
-            return;
-        }
-
-        const timeoutId = setTimeout(() => {
-            setCharIndex(prev => prev + 1);
-        }, 10 / 1.5);
-
-        return () => clearTimeout(timeoutId);
-    }, [charIndex, totalLength]);
-
-    // Derived state: compute visible segments based on charIndex
-    const getVisibleSegments = () => {
-        const visible: Segment[] = [];
-        let remainingChars = charIndex;
-
-        for (const seg of allSegments) {
-            if (remainingChars <= 0) break;
-
-            const content = seg.type === 'text' ? seg.content : seg.text;
-            const len = content.length;
-
-            if (remainingChars >= len) {
-                // Show full segment
-                visible.push(seg);
-                remainingChars -= len;
-            } else {
-                // Show partial segment
-                if (seg.type === 'text') {
-                    visible.push({ type: 'text', content: seg.content.substring(0, remainingChars) });
-                } else {
-                    visible.push({ type: 'link', text: seg.text.substring(0, remainingChars), url: seg.url });
-                }
-                remainingChars = 0;
-            }
-        }
-        return visible;
-    };
+    const getVisibleSegments = () => allSegments;
 
     const typedSegments = getVisibleSegments();
 
